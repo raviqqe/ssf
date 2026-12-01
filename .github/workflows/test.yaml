@@ -25,7 +25,7 @@ jobs:
     runs-on: ubuntu-22.04
     steps:
       - uses: actions/checkout@v7.0.1
-      - uses: streetsidesoftware/cspell-action@v9.2.0
+      - uses: streetsidesoftware/cspell-action@v9.3.0
         with:
           files: "**/*.{md,rs}"
   code-coverage:
